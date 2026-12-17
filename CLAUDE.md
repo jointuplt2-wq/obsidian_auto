@@ -443,12 +443,33 @@ SORT due ASC
 > 🏷️ **English Title** (한글 제목) 이모지
 
 ### 🎯 오늘의 복습 퀴즈 (N/7 정답)   ← 월·목만
-### 💬 오늘의 대화 (Q&A)            ← 질문/답변 표
+### 💬 오늘의 대화 (Q&A)            ← 질문 | 내 답변 → 정답
 ### ✅ 바른 표현 (잘 쓴 문장)
 ### ❌ 틀린 단어와 수정본 (Corrections)
 ### (문법·어휘 표 여러 개)
 ### 🏎️ 조립 진행 상황
 ### 💡 오늘의 팁
+```
+
+
+### 💬 오늘의 대화 (Q&A) 표 형식 ⚠️
+
+> 2026-12-17 사용자 요청. **내 답변 → 정답** 순서를 지킨다.
+
+| 규칙 | 내용 |
+|---|---|
+| 순서 | `내 답변` **→** `정답` |
+| 내 답변 | **흰색(평문)** — 굵게·강조 금지. 사용자가 실제로 친 그대로 |
+| 화살표 | `→` 하나로 구분 |
+| 정답 | 굵게 **bold** 로 표시 |
+| 맞은 문장 | 화살표 없이 평문 + 🏆 만 붙인다 |
+
+```markdown
+| 질문 | 내 답변 → 정답 |
+|---|---|
+| What did you watch? | I watched anything. → **everything** |
+| Do you like snow? | Yes, I like snow, because it don;t fall in Busan. → **it doesn't snow in Busan** |
+| How long? | I lived in Busan for 32 years. 🏆 |
 ```
 
 ### 삽입 스크립트 패턴
