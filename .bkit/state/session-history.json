@@ -38,5 +38,37 @@
     "feature": null,
     "phase": null,
     "progress": null
+  },
+  {
+    "sessionId": "08117a98-f7c2-4d64-b0a2-54dd2209b868",
+    "reason": "other",
+    "endedAt": "2026-12-22T05:07:36.184Z",
+    "feature": null,
+    "phase": null,
+    "progress": null
+  },
+  {
+    "sessionId": "cff23a6b-3c57-4337-b56a-c29472d55aae",
+    "reason": "other",
+    "endedAt": "2026-12-22T05:53:28.335Z",
+    "feature": null,
+    "phase": null,
+    "progress": null
+  },
+  {
+    "sessionId": "4cd2af3a-0e1d-4861-9d64-eb12d0fe7c2e",
+    "reason": "other",
+    "endedAt": "2026-12-23T04:19:13.618Z",
+    "feature": null,
+    "phase": null,
+    "progress": null
+  },
+  {
+    "sessionId": "cff23a6b-3c57-4337-b56a-c29472d55aae",
+    "reason": "other",
+    "endedAt": "2026-12-25T05:13:36.587Z",
+    "feature": null,
+    "phase": null,
+    "progress": null
   }
 ]
