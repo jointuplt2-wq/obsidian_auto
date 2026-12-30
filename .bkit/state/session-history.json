@@ -78,5 +78,13 @@
     "feature": null,
     "phase": null,
     "progress": null
+  },
+  {
+    "sessionId": "6e831a25-ec39-4f55-83ab-5f0d28984bca",
+    "reason": "other",
+    "endedAt": "2026-12-29T04:04:32.794Z",
+    "feature": null,
+    "phase": null,
+    "progress": null
   }
 ]
